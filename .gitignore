@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.env
+.venv/
+.learn/
+.vscode/
+.DS_Store
+
+data/raw/*
+!data/raw/.gitkeep
+
+theory/
